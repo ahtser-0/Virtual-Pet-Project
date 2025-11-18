@@ -1,0 +1,1 @@
+audio_sound_gain(snd_background, 0.1, 0);
